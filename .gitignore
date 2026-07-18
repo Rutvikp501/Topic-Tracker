@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+# Don't commit the raw source excel — it's fetched/cached locally
+data/*.xlsx
+
+# Keep generated output and state IN the repo (that's the point of this project),
+# but if you'd rather regenerate them fresh each time, uncomment below:
+# output/
+# state/state.json

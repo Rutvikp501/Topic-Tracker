@@ -1,0 +1,19 @@
+{
+  "name": "topic-tracker",
+  "version": "1.0.0",
+  "description": "Reads topics from a local (or cloud-backed) Excel file and processes exactly one new, unseen topic per run — writing a per-topic JSON file and tracking what's already been covered.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "reset-state": "node -e \"require('fs').writeFileSync('state/state.json', JSON.stringify({ processedKeys: [], lastRunAt: null }, null, 2))\""
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "node-cron": "^3.0.3"
+  }
+}
